@@ -131,12 +131,12 @@
     <p>
       This is a hard lesson for engineers to learn, and they often push back on
       any restrictions on their drive to explore new and exciting technologies
-      with lofty ideas about how much better our lives will be afterwards. There
+      with lofty ideas about how much better our lives will be afterward. There
       is quite a bit of overlap between what I’m proposing here and the
       reasoning behind the creation of approved technology stacks in general.
     </p>
     <p>
-      I'm not oblicious to the emotion that can back these debates. The key
+      I'm not oblivious to the emotion that can back these debates. The key
       point I want to make is that these decisions are generally not made as
       blindly or as mean-spiritedly as that are sometimes perceived, and that
       there are good reasons to keep the proliferation of technologies in check.
@@ -159,7 +159,7 @@
         >introducing additional solutions with no plan to complete the
         transition is wrong</strong
       >. There are consequences when we introduce new technologies, from
-      up-skilling our teammates to the future maintenance of the code that
+      upskilling our teammates to the future maintenance of the code that
       interacts with it. This is the hard lesson that many inexperienced
       engineers often have trouble with, particularly if they have only
       previously worked in small companies or within small, relatively isolated
@@ -255,7 +255,7 @@
       is not under control. I would love to back this assertion up with hard
       numbers, but it turns out that the cost of these things is intrinsically
       difficult to measure. Who records that the reason a given story within a
-      sprint needs to be sized at 8 instead of 2 because its using a deprecated
+      sprint needs to be sized at 8 instead of 2 because it's using a deprecated
       approach to database queries that few team members understand? Even if
       that gets split off into its own task, who puts labels on all of them or
       otherwise ensures we can track how often it happens?
@@ -269,7 +269,7 @@
       looked unused. I found that it was still called by a JSP. It looked like
       that JSP was used, but I could not get it to log anything in production,
       so initially I was very scared to remove it. It later turned out that the
-      URL was intercepted and directed to a diffent technology stack, just not
+      URL was intercepted and directed to a different technology stack, just not
       while running our
       <a href="https://en.wikipedia.org/wiki/Continuous_integration">CI</a> test
       suite!
@@ -327,21 +327,21 @@
         <a href="https://en.wikipedia.org/wiki/Minimum_viable_product">MVP</a>.
       </li>
       <li>
-        Maintenance is a normal part of software development and engiineers
+        Maintenance is a normal part of software development and engineers
         should be including that work in their estimates.
       </li>
     </ol>
     <p>
-      The first answer is not actuall an answer at all; it is sticking ones
+      The first answer is not actual an answer at all; it is sticking ones
       fingers in their ears and shrieking "<a
         href="https://getyarn.io/yarn-clip/015ea312-6e12-4bf3-b4cb-90795e57029d"
         >La la la I can't hear you la la la!</a
       >" Ignoring the problem in the work’s original scope does not make it go
       away. As for the second, the reality I observe is that when these
       considerations are explicitly excluded from
-      <a href="https://www.scrum.org/resources/what-definition-done">DoD</a>‘s,
+      <a href="https://www.scrum.org/resources/what-definition-done">DoD</a>'s,
       <a href="https://en.wikipedia.org/wiki/Objectives_and_key_results">OKR</a
-      >‘s, sizings, and other metrics, they just get ignored.
+      >'s, sizing, and other metrics, they just get ignored.
     </p>
 
     <p>
@@ -350,10 +350,10 @@
       to other things or even disband entirely. This shifts the burden onto
       future team doing unrelated work later, generally requiring more effort
       and risk than if the original team had just been allowed to finish what
-      they already knew how to do and impacting their own work in in ways that
-      are difficult to anticipate and account for, sometimes drastically.
-      Leaving transitional work unfinished sets future teams up for failure;
-      next time, the team that suffers might be yours.
+      they already knew how to do and impacting their own work in ways that are
+      difficult to anticipate and account for, sometimes drastically. Leaving
+      transitional work unfinished sets future teams up for failure; next time,
+      the team that suffers might be yours.
     </p>
 
     <p>
@@ -367,8 +367,8 @@
       </li>
       <li>
         Some of the in-progress transitions may require specialized knowledge or
-        skillsets that other team will generally not have and that degrades with
-        time; and
+        skill sets that other team will generally not have and that degrades
+        with time; and
       </li>
       <li>
         Some chunks of work, even when understood, carry prohibitive costs.
@@ -382,10 +382,10 @@
     </ol>
 
     <p>
-      I hate to be the b earer of bad news, but I think we have all seen many
+      I hate to be the bearer of bad news, but I think we have all seen many
       times over that an entirely casual approach to long tail cleanup efforts
-      is ineffective. It just doens't work. What works is when it remains
-      assigned to a team for active work until completed or it annoys one
+      is ineffective. It just doesn't work. What works is when it remains
+      assigned to a team for active work until completed, or it annoys one
       particular hero enough that they personally champion it and refuse to give
       up until it's done.
     </p>
@@ -395,7 +395,7 @@
       ever acceptable to leave transitional work unfinished. When you approve a
       project to build a new frontend, you must agree that removing the old one
       is part of the project's cost. If you introduce a new, simplified way to
-      manage your project, you must agree that it will provide all of the
+      manage your project, you must agree that it will provide all the
       functionality of the old way or otherwise deprecate and remove what is no
       longer supported so that two management systems will not remain in use
       indefinitely. New feature can be the priority, but they do not absolve
@@ -437,14 +437,14 @@
     </p>
     <p>
       If management will not do that, then we are left with no other choice than
-      for enginieering to manage it themselves in some way. That isn't great,
-      but if you cannot convince your management team to care about these
-      things, there isn't much else you can do. For organizations that have
-      regularly scheduled times for free work, pet projects, or general
-      engineering health, teams can self-organize cleanup projects to address
-      this. If you don't even have that, I suggest you gather the evidence and
-      make the case to your management team, as there is realistically no other
-      way for things to improve.
+      for engineering to manage it themselves in some way. That isn't great, but
+      if you cannot convince your management team to care about these things,
+      there isn't much else you can do. For organizations that have regularly
+      scheduled times for free work, pet projects, or general engineering
+      health, teams can self-organize cleanup projects to address this. If you
+      don't even have that, I suggest you gather the evidence and make the case
+      to your management team, as there is realistically no other way for things
+      to improve.
     </p>
 
     <h2>Case Study: JSON</h2>
@@ -489,7 +489,7 @@
       complicated and could always be handled by a thin façade if it’s really
       that annoying. Those libraries are also less widely used and less powerful
       than Jackson. Finally, they lack the inertia of the code base, where it
-      will naturally be much easie to adopt Jackson 2 than it would be to move
+      will naturally be much easier to adopt Jackson 2 than it would be to move
       to an entirely unrelated technology choice. The Jackson 1.x Wrapper is
       largely pointless, but it is also might help make the transition to
       Jackson 2 easier in some cases. We certainly have bigger fish to fry.
@@ -501,8 +501,8 @@
     <p>From this, we can develop a plan:</p>
     <ul>
       <li>
-        Replace JSON-java use (both the realy one and the old fork) with Jackson
-        2 and remove the old dependencies
+        Replace JSON-java use (both the really one and the old fork) with
+        Jackson 2 and remove the old dependencies
       </li>
       <li>Replace Gson use with Jackson 2 and remove the old dependency</li>
       <li>
@@ -537,7 +537,7 @@
 
     <h2>License</h2>
     <p>
-      The contents of this web site are Copyright 2025 Chris Fuller and provided
+      The contents of this website are Copyright 2025 Chris Fuller and provided
       under the
       <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en"
         >Creative Commons Attribution-NonCommercial 4.0 International Deed</a
