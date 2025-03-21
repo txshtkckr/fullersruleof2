@@ -25,11 +25,11 @@
       <h2>Background</h2>
       <p>
         I proposed Fuller's Rule of Two (FR2) while working at
-        <a href="https://www.atlassian.com">Atlassian</a>. This web
-        page summarizes most of the key points that I made in the original blog
-        post, but I have heavily edited it to limit references to
-        company-internal activities and struggles. I have also adjusted the
-        content for a more general software development audience.
+        <a href="https://www.atlassian.com">Atlassian</a>. This web page
+        summarizes most of the key points that I made in the original blog post,
+        but I have heavily edited it to limit references to company-internal
+        activities and struggles. I have also adjusted the content for a more
+        general software development audience.
       </p>
       <p>
         In proposing <strong>Fuller's Rule of Two</strong>, I have a very
@@ -123,12 +123,13 @@
         been here before, but I think if we are honest with ourselves, we know
         exactly where this inevitably leads:
       </p>
-      <p>
+      <div>
         <img
           src="standards.png"
+          class="illustration"
           alt="An XKCD comic sarcastically illustrating how engineers tend to want to create more standards to standardise standards"
         />
-      </p>
+      </div>
 
       <h3>Interlude: Drama &#x1f336;</h3>
       <p>
@@ -152,11 +153,9 @@
       <p>
         <img
           src="tg.png"
-          id="technical-guidance-rating"
+          class="rating-label"
           alt="An image mimicking the parental-guidance-suggested logo this content needs 'technical guidance'"
         />
-      </p>
-      <p>
         So here’s my pitch to make myself unpopular with some of my fellow
         engineers: Initiatives like formal technology stacks are good for the
         company, even when unnecessarily restrictive to the more adventurous
@@ -266,10 +265,10 @@
         numbers, but it turns out that the cost of these things is intrinsically
         difficult to measure. Who records that the reason a given story within a
         sprint needs to be sized at 8 story points instead of just 2 because
-        it's using a seriously outdated approach to database queries that few team
-        members can even understand at this point? Even if updating it gets split
-        off into a separate task, who puts labels on all of them or otherwise
-        ensures we can track how often this happens?
+        it's using a seriously outdated approach to database queries that few
+        team members can even understand at this point? Even if updating it gets
+        split off into a separate task, who puts labels on all of them or
+        otherwise ensures we can track how often this happens?
       </p>
 
       <p>
@@ -314,10 +313,11 @@
       <p>
         User-facing migrations are particularly problematic because they result
         in inconsistent and/or slow user experiences. A new user interface is
-        created, and the UI is updated for common tasks, but a <strong>decade</strong>
-        later there are still many admin pages that remain in the old technology
-        stack. I am convinced that customer pain is not given the weight that it
-        deserves when we fail to prioritize the completion of such projects.
+        created, and the UI is updated for common tasks, but a
+        <strong>decade</strong> later there are still many admin pages that
+        remain in the old technology stack. I am convinced that customer pain is
+        not given the weight that it deserves when we fail to prioritize the
+        completion of such projects.
       </p>
 
       <h3>And Yet...</h3>
@@ -365,9 +365,9 @@
         future teams doing unrelated work later, generally requiring more effort
         and risk than if the original team had just been allowed to finish what
         they already knew how to do. It also tends to impact their own work in
-        ways that are difficult to anticipate and account for, sometimes drastically.
-        Leaving transitional work unfinished sets future teams up for failure;
-        next time, the team that suffers might be yours.
+        ways that are difficult to anticipate and account for, sometimes
+        drastically. Leaving transitional work unfinished sets future teams up
+        for failure; next time, the team that suffers might be yours.
       </p>
 
       <p>
@@ -444,10 +444,10 @@
       <p>
         Option 1 is the healthiest, but unpopular at companies that like having
         the freedom to shuffle people about according to demand. I have seen
-        Option 2 working in practice (long ago on my team at IBM, of all places!)
-        and found it quite effective, but many companies are not eager to assign
-        headcount to general-purpose garbage collectors. I think the only
-        management path this really leaves is if projects with active work
+        Option 2 working in practice (long ago on my team at IBM, of all
+        places!) and found it quite effective, but many companies are not eager
+        to assign headcount to general-purpose garbage collectors. I think the
+        only management path this really leaves is if projects with active work
         must be assigned to new owning teams and cannot be left unattended.
       </p>
       <p>

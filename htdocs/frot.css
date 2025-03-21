@@ -104,3 +104,15 @@ blockquote {
   color: var(--text-secondary);
   font-style: italic;
 }
+
+img.illustration {
+  width: 50%;
+  margin: auto;
+  display: block;
+}
+
+img.rating-label {
+  width: 30%;
+  float: right;
+  padding-left: 1em;
+}
